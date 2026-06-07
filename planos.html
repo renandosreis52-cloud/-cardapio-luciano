@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cardápio Digital • Planos</title>
+<style>
+  :root{--creme:#fbf3e0;--preto:#100f0f;--laranja:#e4a462;--queimado:#bf4c1e;--dim:#6b6256;--verde:#1f8a3b;--glow:191,76,30}
+  *{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',Roboto,system-ui,sans-serif}
+  body{background:#0e0a07;color:#fff}
+  a{text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+  /* HERO */
+  .hero{background:radial-gradient(120% 90% at 50% 0%,#2a1d12 0%,#0e0a07 60%);padding:54px 0 30px;text-align:center}
+  .hero .tag{display:inline-block;background:rgba(var(--glow),.18);color:var(--laranja);border:1px solid rgba(var(--glow),.4);padding:6px 14px;border-radius:30px;font-size:12px;font-weight:700;margin-bottom:18px}
+  .hero h1{font-size:38px;font-weight:900;line-height:1.1;max-width:760px;margin:0 auto}
+  .hero h1 b{color:var(--laranja)}
+  .hero p{color:#cfc6b6;font-size:16px;max-width:620px;margin:16px auto 0;line-height:1.5}
+  .hero .cmp{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+  .hero .cmp span{background:#17120c;border:1px solid #2a2018;border-radius:30px;padding:8px 14px;font-size:13px;color:#e7dcc6}
+  .hero .cmp b{color:var(--verde)}
+  /* PLANOS */
+  .planos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:40px auto;align-items:stretch}
+  @media(max-width:840px){.planos{grid-template-columns:1fr;max-width:420px}}
+  .plan{background:#16100a;border:1.5px solid #2a2018;border-radius:20px;padding:26px 22px;display:flex;flex-direction:column;position:relative}
+  .plan.pop{border-color:var(--queimado);box-shadow:0 0 0 1px var(--queimado),0 20px 50px rgba(var(--glow),.25);transform:scale(1.02)}
+  .plan .pop-tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--queimado);color:#fff;font-size:11px;font-weight:800;padding:5px 14px;border-radius:30px;white-space:nowrap}
+  .plan h3{font-size:20px;font-weight:800}
+  .plan .pdesc{color:var(--dim);font-size:13px;margin-top:4px;min-height:34px}
+  .plan .price{margin:16px 0 6px}
+  .plan .price .v{font-size:38px;font-weight:900}
+  .plan .price .v small{font-size:15px;color:var(--dim);font-weight:600}
+  .plan .price .cond{font-size:12px;color:var(--laranja)}
+  .feat{list-style:none;margin:16px 0;flex:1}
+  .feat li{display:flex;gap:9px;align-items:flex-start;font-size:13.5px;color:#e7dcc6;padding:7px 0;border-bottom:1px solid #1f1810}
+  .feat li .ic{color:var(--verde);font-weight:800;flex-shrink:0}
+  .feat li.no{color:#6b6256}.feat li.no .ic{color:#4a423a}
+  .cta{display:block;text-align:center;padding:14px;border-radius:12px;font-weight:800;font-size:15px;cursor:pointer;transition:.15s}
+  .cta.primary{background:var(--queimado);color:#fff}.cta.primary:hover{filter:brightness(1.1)}
+  .cta.ghost{background:transparent;color:var(--laranja);border:2px solid var(--queimado)}.cta.ghost:hover{background:rgba(var(--glow),.15)}
+  /* DEMO + RODAPÉ */
+  .demo{text-align:center;padding:30px 0 10px}
+  .demo a{display:inline-block;margin:6px;color:#cfc6b6;border:1px solid #2a2018;border-radius:30px;padding:10px 18px;font-size:14px}
+  .demo a:hover{border-color:var(--laranja);color:#fff}
+  .foot{text-align:center;color:#5a5147;font-size:12px;padding:30px 0 40px}
+  .float{position:fixed;bottom:18px;right:18px;background:#25D366;color:#fff;border-radius:30px;padding:13px 20px;font-weight:800;font-size:14px;box-shadow:0 8px 24px rgba(0,0,0,.4);display:flex;align-items:center;gap:8px;z-index:50}
+</style>
+</head>
+<body>
+  <div class="hero">
+    <div class="wrap">
+      <span class="tag">🍔 Cardápio digital + delivery próprio</span>
+      <h1>Tenha seu <b>cardápio digital</b> e receba pedidos no WhatsApp — <b>sem pagar comissão</b></h1>
+      <p>Seu cliente monta o pedido sozinho e cai pronto no seu WhatsApp. Você gerencia tudo num painel simples. Pague só a mensalidade — <b>0% de comissão por pedido</b>.</p>
+      <div class="cmp">
+        <span>✅ <b>Sem comissão</b> por pedido</span>
+        <span>✅ Pedido direto no seu WhatsApp</span>
+        <span>✅ Você é dono da sua base de clientes</span>
+        <span>✅ 7 dias grátis</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="planos">
+      <!-- BÁSICO -->
+      <div class="plan">
+        <h3>Básico</h3>
+        <div class="pdesc">Pro pequeno delivery começar a vender online já.</div>
+        <div class="price"><div class="v">R$ 90<small>/mês</small></div><div class="cond">7 dias grátis pra testar</div></div>
+        <ul class="feat">
+          <li><span class="ic">✓</span> Link do cardápio digital (link na bio)</li>
+          <li><span class="ic">✓</span> Pedidos direto no seu WhatsApp</li>
+          <li><span class="ic">✓</span> Fotos, categorias, busca e destaques</li>
+          <li><span class="ic">✓</span> Opcionais (tamanho, adicionais, borda)</li>
+          <li><span class="ic">✓</span> Retirada e entrega por bairro</li>
+          <li class="no"><span class="ic">×</span> Painel de gestão</li>
+          <li class="no"><span class="ic">×</span> Relatório de vendas</li>
+          <li class="no"><span class="ic">×</span> Auto-atendimento com IA</li>
+        </ul>
+        <a class="cta ghost" href="#" onclick="contratar('Básico')">Quero o Básico</a>
+      </div>
+      <!-- COMPLETO -->
+      <div class="plan pop">
+        <div class="pop-tag">⭐ MAIS POPULAR</div>
+        <h3>Completo</h3>
+        <div class="pdesc">Você no controle: gerencia tudo e acompanha as vendas.</div>
+        <div class="price"><div class="v">R$ 200<small>/mês</small></div><div class="cond">7 dias grátis pra testar</div></div>
+        <ul class="feat">
+          <li><span class="ic">✓</span> <b>Tudo do Básico</b>, mais:</li>
+          <li><span class="ic">✓</span> Painel de gestão (login do dono)</li>
+          <li><span class="ic">✓</span> Atualize cardápio, preço e foto sozinho</li>
+          <li><span class="ic">✓</span> Pedidos em tempo real + status</li>
+          <li><span class="ic">✓</span> Relatório de vendas e mais vendidos</li>
+          <li><span class="ic">✓</span> Cupons, promoções e agendamento</li>
+          <li><span class="ic">✓</span> Impressão de comanda</li>
+          <li class="no"><span class="ic">×</span> Auto-atendimento com IA</li>
+        </ul>
+        <a class="cta primary" href="#" onclick="contratar('Completo')">Quero o Completo</a>
+      </div>
+      <!-- ENTERPRISE -->
+      <div class="plan">
+        <h3>Enterprise</h3>
+        <div class="pdesc">Operação grande, com atendimento automático e integrações.</div>
+        <div class="price"><div class="v" style="font-size:30px">Sob consulta</div><div class="cond">Feito pra escalar</div></div>
+        <ul class="feat">
+          <li><span class="ic">✓</span> <b>Tudo do Completo</b>, mais:</li>
+          <li><span class="ic">✓</span> 🤖 Auto-atendimento com IA no WhatsApp</li>
+          <li><span class="ic">✓</span> Responde e fecha pedido sozinho 24h</li>
+          <li><span class="ic">✓</span> Entende áudio do cliente</li>
+          <li><span class="ic">✓</span> Múltiplas lojas / franquias</li>
+          <li><span class="ic">✓</span> Integrações e pagamento online</li>
+          <li><span class="ic">✓</span> Suporte prioritário</li>
+        </ul>
+        <a class="cta ghost" href="#" onclick="contratar('Enterprise')">Falar com vendas</a>
+      </div>
+    </div>
+
+    <div class="demo">
+      <div style="color:#cfc6b6;font-size:14px;margin-bottom:6px">👀 Veja funcionando (demonstração real):</div>
+      <a href="index.html" target="_blank">🍔 Ver cardápio do cliente</a>
+      <a href="painel.html" target="_blank">📊 Ver painel de gestão</a>
+    </div>
+    <div class="foot">Cardápio Digital • Sem comissão por pedido • Você é dono dos seus clientes</div>
+  </div>
+
+  <a class="float" href="#" onclick="contratar('Geral')">📲 Falar com vendas</a>
+
+<script>
+  const VENDAS="5519971067579"; // WhatsApp de vendas (19) 97106-7579
+  function contratar(plano){
+    const msg=`Olá! Vim da página de planos e quero contratar o plano *${plano}* do cardápio digital. Pode me passar os detalhes?`;
+    window.open(`https://wa.me/${VENDAS}?text=${encodeURIComponent(msg)}`,'_blank');
+  }
+</script>
+</body>
+</html>
